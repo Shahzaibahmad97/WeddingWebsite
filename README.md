@@ -251,50 +251,44 @@ See detailed instructions in [RSVP_GOOGLE_SHEETS_SETUP.md](RSVP_GOOGLE_SHEETS_SE
 
 ### Deploy to Vercel (Recommended)
 
-1. **Push Your Code to GitHub** (without `wedding.config.js` - it's in .gitignore)
+**⚠️ Important:** Your `wedding.config.js` is in `.gitignore` for privacy. See [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md) for detailed deployment options.
+
+#### Quick Deploy with Vercel CLI (Easiest)
 
 ```bash
-git add .
-git commit -m "Initial commit"
-git push origin main
+# Install Vercel CLI
+npm install -g vercel
+
+# Login to Vercel
+vercel login
+
+# Deploy (includes your local wedding.config.js)
+vercel --prod
 ```
 
-2. **Import to Vercel**
-   - Go to [vercel.com](https://vercel.com)
-   - Click "New Project"
-   - Import your GitHub repository
-   - Vercel will auto-detect Next.js
+✅ Your site is live! The CLI deploys from your local files, including your config.
 
-3. **Add Your Configuration**
+#### Alternative: Deploy via GitHub Integration
 
-   After deploying, you need to add your `wedding.config.js` file to Vercel:
+If you prefer using Vercel's GitHub integration:
 
-   **Option A: Environment Variables (Not recommended for this project)**
-   - This project needs the actual config file, not env variables
-
-   **Option B: Upload via Vercel CLI** (Recommended)
+1. **Push code to GitHub** (config is gitignored)
    ```bash
-   # Install Vercel CLI
-   npm install -g vercel
-
-   # Login to Vercel
-   vercel login
-
-   # Link your project
-   vercel link
-
-   # Upload your config file
-   # Copy wedding.config.js to your project root on Vercel's server
-   # Then redeploy
-   vercel --prod
+   git add .
+   git commit -m "Initial commit"
+   git push origin main
    ```
 
-   **Option C: Manual Upload**
-   - After first deployment, use Vercel dashboard to add the file
-   - Or commit `wedding.config.js` to a private branch and deploy from there
+2. **Temporarily add config for first build**
+   - See [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md) Option 2 for detailed steps
+   - Or use a private repository and commit the config
 
-4. **Your Site is Live!**
-   - Visit `your-project.vercel.app`
+3. **Import to Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Click "New Project" → Import your repo
+   - Deploy
+
+**📖 See [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md) for complete deployment solutions**
 
 ### Deploy to GitHub Pages
 
