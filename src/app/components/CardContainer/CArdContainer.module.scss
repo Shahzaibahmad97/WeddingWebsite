@@ -1,0 +1,55 @@
+@import "./../../styles/abstracts/media_queries";
+
+.upperDivider {
+  position: relative;
+  width: 80vw;
+  max-width: 70.5rem;
+  height: 3rem;
+  margin-bottom: 2rem;
+  @include tabPot() {
+    margin-bottom: 0.5rem;
+  }
+}
+.lowerDivider {
+  position: relative;
+  width: 80vw;
+  max-width: 70.5rem;
+  height: 3rem;
+  transform: rotate(180deg);
+  margin-top: 2rem;
+  @include tabPot() {
+    margin-top: 0.5rem;
+  }
+}
+.toggleCon {
+  position: relative;
+  font-family: var(--font-quicksand);
+  height: 2rem;
+  width: 70.5rem;
+  @include tabPot() {
+    width: 88vw;
+  }
+}
+.toggleBody {
+  position: absolute;
+  right: 0;
+  display: flex;
+  align-items: center;
+  align-self: flex-end;
+  color: #333335;
+  font-weight: 600;
+  font-size: 1.8rem;
+  // margin: 0 42rem;
+  @include tabPot() {
+    // margin: 0;
+    font-size: 1rem;
+  }
+}
+.mainWrapper {
+  width: 70.5rem;
+  height: 99rem;
+  @include tabPot() {
+    width: 88vw;
+    height: 49rem;
+  }
+}

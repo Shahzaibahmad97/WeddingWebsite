@@ -1,0 +1,29 @@
+@import "./../../styles/abstracts/media_queries";
+
+.infinite-cards {
+  width: 70.5rem;
+  height: 99rem;
+  @include tabPot() {
+    width: 88vw;
+    height: 49rem;
+  }
+  display: grid;
+  place-items: center center;
+  position: relative;
+  .card {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 70.5rem;
+    height: 99rem;
+    @include tabPot() {
+      width: 88vw;
+      height: 49rem;
+    }
+    border-radius: 15px;
+    color: #fff;
+    display: grid;
+    place-items: center center;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,479 @@
+@import "./../../../styles/abstracts/media_queries";
+
+.mainBody {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background-color: white;
+  &[data-size="predifined"] {
+    width: 70.5rem;
+    height: 99rem;
+    @include tabPot() {
+      width: 88vw;
+      height: 49rem;
+    }
+  }
+  & img {
+    object-fit: cover;
+  }
+  &Overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    padding: 5rem 4.5rem;
+    @include tabPot() {
+      padding: 3rem 2.5rem;
+    }
+  }
+}
+.border {
+  &Thin {
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    @include tabPot() {
+      padding: 0.5rem;
+    }
+    border: 1px solid transparent;
+    // prettier-ignore
+    border-image: linear-gradient(45deg, #E0AC0F 25%, #E0AC0F 25.39%, #DDAA0F 25.59%, #DBA80E 25.78%, #D9A70E 25.98%, #D8A50E 26.17%, #D6A30D 26.37%, #D4A20D 26.56%, #D2A10C 26.76%, #D1A00C 26.95%, #CF9E0C 27.15%, #CD9D0C 27.34%, #CB9C0B 27.54%, #C99A0B 27.73%, #C8990B 27.93%, #C6970A 28.13%, #C4950A 28.32%, #C2940A 28.52%, #C09209 28.71%, #BF9109 28.91%, #BD9008 29.1%, #BB8E08 29.3%, #B98D08 29.49%, #B78B08 29.69%, #B68A07 29.88%, #B48807 30.08%, #B28706 30.27%, #B08506 30.47%, #AE8406 30.66%, #AC8206 30.86%, #AB8106 31.05%, #A98005 31.25%, #A77F05 31.45%, #A57D04 31.64%, #A47B04 31.84%, #A27A04 32.03%, #A07804 32.23%, #9E7703 32.42%, #9C7503 32.62%, #9A7402 32.81%, #987202 33.01%, #977102 33.2%, #956F02 33.4%, #936E01 33.59%, #926D01 33.79%, #906B00 33.98%, #8F6B01 34.18%, #8E6A01 34.38%, #906D04 34.57%, #926F07 34.77%, #94710A 34.96%, #95730C 35.16%, #97760F 35.35%, #997812 35.55%, #9A7A14 35.74%, #9C7C17 35.94%, #9E7E1A 36.13%, #A0811D 36.33%, #A2831F 36.52%, #A48622 36.72%, #A68825 36.91%, #A78A28 37.11%, #A98D2B 37.3%, #AB8F2D 37.5%, #AC9130 37.7%, #AE9333 37.89%, #B09535 38.09%, #B29838 38.28%, #B49A3B 38.48%, #B69C3E 38.67%, #B89F41 38.87%, #B9A143 39.06%, #BBA346 39.26%, #BDA549 39.45%, #BEA84B 39.65%, #C0AA4E 39.84%, #C2AC51 40.04%, #C4AE54 40.23%, #C6B056 40.43%, #C8B359 40.63%, #C9B55C 40.82%, #CBB85F 41.02%, #CDBA62 41.21%, #CFBC64 41.41%, #D1BE67 41.6%, #D2C16A 41.8%, #D4C36C 41.99%, #D6C56F 42.19%, #D8C772 42.38%, #DACA75 42.58%, #DCCC77 42.77%, #DDCE7A 42.97%, #DFD17D 43.16%, #E1D380 43.36%, #E2D583 43.55%, #E4D785 43.75%, #E6D988 43.95%, #E8DC8B 44.14%, #EADE8D 44.34%, #ECE190 44.53%, #EDE393 44.73%, #EFE596 44.92%, #F1E899 45.12%, #F3EA9B 45.31%, #F5EC9E 45.51%, #F6EEA1 45.7%, #F8F0A3 45.9%, #FAF3A6 46.09%, #FCF5A9 46.29%, #FEF7AC 46.48%, #FEF8AD 46.68%, #FFF9AE 46.88%, #FFF8AD 47.66%, #FEF8AD 48.05%, #FEF8AC 48.44%, #FEF8AB 48.83%, #FEF8AB 49.02%, #FEF7AA 49.22%, #FEF7AA 49.61%, #FDF7A9 50%, #FDF7A9 50.39%, #FDF7A8 50.78%, #FDF6A8 50.98%, #FDF6A7 51.17%, #FDF6A6 51.56%, #FDF6A6 51.95%, #FCF6A5 52.34%, #FCF5A4 52.73%, #FBF3A3 52.93%, #F9F1A1 53.13%, #F8EF9E 53.32%, #F6ED9C 53.52%, #F4EA9A 53.71%, #F3E898 53.91%, #F1E696 54.1%, #EFE494 54.3%, #EDE292 54.49%, #ECDF90 54.69%, #EBDD8E 54.88%, #E9DB8C 55.08%, #E8D989 55.27%, #E6D687 55.47%, #E4D485 55.66%, #E2D283 55.86%, #E1CF81 56.05%, #DFCD7F 56.25%, #DECB7D 56.45%, #DCC87B 56.64%, #DAC679 56.84%, #D8C477 57.03%, #D6C275 57.23%, #D5BF72 57.42%, #D3BD70 57.62%, #D2BB6E 57.81%, #D1B86C 58.01%, #CFB66A 58.2%, #CDB468 58.4%, #CBB266 58.59%, #CAB064 58.79%, #C8AD62 58.98%, #C7AB60 59.18%, #C5A95D 59.38%, #C3A75B 59.57%, #C1A459 59.77%, #BFA257 59.96%, #BEA055 60.16%, #BC9D53 60.35%, #BB9B51 60.55%, #BA994F 60.74%, #B8964C 60.94%, #B6944A 61.13%, #B49248 61.33%, #B39046 61.52%, #B18D44 61.72%, #AF8B42 61.91%, #AE8940 62.11%, #AC863E 62.3%, #AA843C 62.5%, #A9823A 62.7%, #A78037 62.89%, #A67E35 63.09%, #A47B33 63.28%, #A27931 63.48%, #A1772F 63.67%, #9F742D 63.87%, #9D722B 64.06%, #9D7129 64.26%, #9C7028 64.45%, #9D7128 64.65%, #9E7228 64.84%, #9F7328 65.04%, #A17428 65.23%, #A27528 65.43%, #A37728 65.63%, #A47828 65.82%, #A57928 66.02%, #A77A28 66.21%, #A87B28 66.41%, #A97C28 66.6%, #AA7E28 66.8%, #AB7F28 66.99%, #AD8028 67.19%, #AE8128 67.38%, #AF8228 67.58%, #B08428 67.77%, #B28528 67.97%, #B38628 68.16%, #B48728 68.36%, #B58828 68.55%, #B68A28 68.75%, #B78B28 68.95%, #B98C28 69.14%, #BA8D28 69.34%, #BB8E28 69.53%, #BC9028 69.73%, #BE9127 69.92%, #BF9227 70.12%, #C09327 70.31%, #C19427 70.51%, #C29527 70.7%, #C49627 70.9%, #C59827 71.09%, #C69927 71.29%, #C79A27 71.48%, #C89B27 71.68%, #CA9C27 71.88%, #CB9E27 72.07%, #CC9F27 72.27%, #CEA027 72.46%, #CFA127 72.66%, #D0A227 72.85%, #D1A327 73.05%, #D2A427 73.24%, #D3A627 73.44%, #D4A727 73.63%, #D6A827 73.83%, #D7A927 74.02%, #D8AA27 74.22%, #DAAC27 74.41%, #DBAD27 74.61%, #DCAE27 74.8%, #DDAF27 75%);
+    border-image-slice: 1;
+  }
+  &Thick {
+    width: 100%;
+    height: 100%;
+    padding: 1.3rem;
+    @include tabPot() {
+      padding: 0.8rem;
+    }
+    border: 3px solid transparent;
+    // prettier-ignore
+    border-image: linear-gradient(45deg, #E0AC0F 25%, #E0AC0F 25.39%, #DDAA0F 25.59%, #DBA80E 25.78%, #D9A70E 25.98%, #D8A50E 26.17%, #D6A30D 26.37%, #D4A20D 26.56%, #D2A10C 26.76%, #D1A00C 26.95%, #CF9E0C 27.15%, #CD9D0C 27.34%, #CB9C0B 27.54%, #C99A0B 27.73%, #C8990B 27.93%, #C6970A 28.13%, #C4950A 28.32%, #C2940A 28.52%, #C09209 28.71%, #BF9109 28.91%, #BD9008 29.1%, #BB8E08 29.3%, #B98D08 29.49%, #B78B08 29.69%, #B68A07 29.88%, #B48807 30.08%, #B28706 30.27%, #B08506 30.47%, #AE8406 30.66%, #AC8206 30.86%, #AB8106 31.05%, #A98005 31.25%, #A77F05 31.45%, #A57D04 31.64%, #A47B04 31.84%, #A27A04 32.03%, #A07804 32.23%, #9E7703 32.42%, #9C7503 32.62%, #9A7402 32.81%, #987202 33.01%, #977102 33.2%, #956F02 33.4%, #936E01 33.59%, #926D01 33.79%, #906B00 33.98%, #8F6B01 34.18%, #8E6A01 34.38%, #906D04 34.57%, #926F07 34.77%, #94710A 34.96%, #95730C 35.16%, #97760F 35.35%, #997812 35.55%, #9A7A14 35.74%, #9C7C17 35.94%, #9E7E1A 36.13%, #A0811D 36.33%, #A2831F 36.52%, #A48622 36.72%, #A68825 36.91%, #A78A28 37.11%, #A98D2B 37.3%, #AB8F2D 37.5%, #AC9130 37.7%, #AE9333 37.89%, #B09535 38.09%, #B29838 38.28%, #B49A3B 38.48%, #B69C3E 38.67%, #B89F41 38.87%, #B9A143 39.06%, #BBA346 39.26%, #BDA549 39.45%, #BEA84B 39.65%, #C0AA4E 39.84%, #C2AC51 40.04%, #C4AE54 40.23%, #C6B056 40.43%, #C8B359 40.63%, #C9B55C 40.82%, #CBB85F 41.02%, #CDBA62 41.21%, #CFBC64 41.41%, #D1BE67 41.6%, #D2C16A 41.8%, #D4C36C 41.99%, #D6C56F 42.19%, #D8C772 42.38%, #DACA75 42.58%, #DCCC77 42.77%, #DDCE7A 42.97%, #DFD17D 43.16%, #E1D380 43.36%, #E2D583 43.55%, #E4D785 43.75%, #E6D988 43.95%, #E8DC8B 44.14%, #EADE8D 44.34%, #ECE190 44.53%, #EDE393 44.73%, #EFE596 44.92%, #F1E899 45.12%, #F3EA9B 45.31%, #F5EC9E 45.51%, #F6EEA1 45.7%, #F8F0A3 45.9%, #FAF3A6 46.09%, #FCF5A9 46.29%, #FEF7AC 46.48%, #FEF8AD 46.68%, #FFF9AE 46.88%, #FFF8AD 47.66%, #FEF8AD 48.05%, #FEF8AC 48.44%, #FEF8AB 48.83%, #FEF8AB 49.02%, #FEF7AA 49.22%, #FEF7AA 49.61%, #FDF7A9 50%, #FDF7A9 50.39%, #FDF7A8 50.78%, #FDF6A8 50.98%, #FDF6A7 51.17%, #FDF6A6 51.56%, #FDF6A6 51.95%, #FCF6A5 52.34%, #FCF5A4 52.73%, #FBF3A3 52.93%, #F9F1A1 53.13%, #F8EF9E 53.32%, #F6ED9C 53.52%, #F4EA9A 53.71%, #F3E898 53.91%, #F1E696 54.1%, #EFE494 54.3%, #EDE292 54.49%, #ECDF90 54.69%, #EBDD8E 54.88%, #E9DB8C 55.08%, #E8D989 55.27%, #E6D687 55.47%, #E4D485 55.66%, #E2D283 55.86%, #E1CF81 56.05%, #DFCD7F 56.25%, #DECB7D 56.45%, #DCC87B 56.64%, #DAC679 56.84%, #D8C477 57.03%, #D6C275 57.23%, #D5BF72 57.42%, #D3BD70 57.62%, #D2BB6E 57.81%, #D1B86C 58.01%, #CFB66A 58.2%, #CDB468 58.4%, #CBB266 58.59%, #CAB064 58.79%, #C8AD62 58.98%, #C7AB60 59.18%, #C5A95D 59.38%, #C3A75B 59.57%, #C1A459 59.77%, #BFA257 59.96%, #BEA055 60.16%, #BC9D53 60.35%, #BB9B51 60.55%, #BA994F 60.74%, #B8964C 60.94%, #B6944A 61.13%, #B49248 61.33%, #B39046 61.52%, #B18D44 61.72%, #AF8B42 61.91%, #AE8940 62.11%, #AC863E 62.3%, #AA843C 62.5%, #A9823A 62.7%, #A78037 62.89%, #A67E35 63.09%, #A47B33 63.28%, #A27931 63.48%, #A1772F 63.67%, #9F742D 63.87%, #9D722B 64.06%, #9D7129 64.26%, #9C7028 64.45%, #9D7128 64.65%, #9E7228 64.84%, #9F7328 65.04%, #A17428 65.23%, #A27528 65.43%, #A37728 65.63%, #A47828 65.82%, #A57928 66.02%, #A77A28 66.21%, #A87B28 66.41%, #A97C28 66.6%, #AA7E28 66.8%, #AB7F28 66.99%, #AD8028 67.19%, #AE8128 67.38%, #AF8228 67.58%, #B08428 67.77%, #B28528 67.97%, #B38628 68.16%, #B48728 68.36%, #B58828 68.55%, #B68A28 68.75%, #B78B28 68.95%, #B98C28 69.14%, #BA8D28 69.34%, #BB8E28 69.53%, #BC9028 69.73%, #BE9127 69.92%, #BF9227 70.12%, #C09327 70.31%, #C19427 70.51%, #C29527 70.7%, #C49627 70.9%, #C59827 71.09%, #C69927 71.29%, #C79A27 71.48%, #C89B27 71.68%, #CA9C27 71.88%, #CB9E27 72.07%, #CC9F27 72.27%, #CEA027 72.46%, #CFA127 72.66%, #D0A227 72.85%, #D1A327 73.05%, #D2A427 73.24%, #D3A627 73.44%, #D4A727 73.63%, #D6A827 73.83%, #D7A927 74.02%, #D8AA27 74.22%, #DAAC27 74.41%, #DBAD27 74.61%, #DCAE27 74.8%, #DDAF27 75%);
+    border-image-slice: 1;
+  }
+}
+.mainContent {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0px 2.969999074935913px 2.969999074935913px rgba(0, 0, 0, 0.25));
+  backdrop-filter: blur(2.5987491607666016px);
+  background-color: rgba(255, 255, 255, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 3rem;
+  @include tabPot() {
+    padding-top: 1rem;
+  }
+}
+.header {
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-cinzelDecorative);
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 700;
+  // line-height: 169.5%; /* 25.171px */
+  letter-spacing: 4.603px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  @include tabPot() {
+    font-size: 1.485rem;
+  }
+  &Decorative {
+    position: relative;
+    width: 18rem;
+    height: 3rem;
+    @include tabPot() {
+      width: 11rem;
+      height: 2.2rem;
+    }
+  }
+}
+.invitationText {
+  margin-top: 5rem;
+  padding: 0 1rem;
+  color: #703e2a;
+  text-align: center;
+  font-size: 2.2rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 15.266px */
+  letter-spacing: 1.307px;
+  margin-bottom: 1rem;
+  @include tabPot() {
+    padding: 0 0.5rem;
+    margin-top: 1rem;
+    font-size: 1.188rem;
+    line-height: 128.5%; /* 15.266px */
+    margin-bottom: 0;
+  }
+  @include customBreakPoint(425px) {
+    font-size: 0.9rem;
+  }
+  & [data-type="bold"] {
+    font-size: 2rem;
+    font-weight: 700;
+    @include tabPot() {
+      font-size: 0.8rem;
+    }
+  }
+}
+.names {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  @include tabPot() {
+    margin-top: 1.5rem;
+  }
+
+  & .groomName,
+  & .brideName {
+    color: #703e2a;
+    text-align: center;
+    font-family: var(--font-greatvibes);
+    font-size: 6rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(112, 62, 42, 0.15);
+    position: relative;
+    @include tabPot() {
+      font-size: 3.5rem;
+    }
+    @include customBreakPoint(425px) {
+      font-size: 2.8rem;
+    }
+  }
+
+  & .and {
+    color: #703e2a;
+    text-align: center;
+    font-family: var(--font-greatvibes);
+    font-size: 4rem;
+    font-style: normal;
+    font-weight: 400;
+    margin: 1rem 0;
+    @include tabPot() {
+      font-size: 2.5rem;
+      margin: 0.5rem 0;
+    }
+  }
+}
+.dateSection {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  @include tabPot() {
+    margin-top: 0.5rem;
+  }
+}
+.month {
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 169.5%;
+  letter-spacing: 2.8px;
+  margin-bottom: -0.5rem;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 2px rgba(112, 62, 42, 0.1);
+  @include tabPot() {
+    font-size: 1.2rem;
+    margin-bottom: 0;
+  }
+}
+.dateSubsection {
+  display: flex;
+  align-items: center;
+  column-gap: 1.5rem;
+  justify-content: center;
+  @include tabPot() {
+    column-gap: 0.95rem;
+  }
+}
+.dayofweekTime {
+  padding: 0.224rem;
+  border-top: 1.307px solid #ab7965;
+  border-bottom: 1.307px solid #ab7965;
+  font-family: var(--font-quicksand);
+  color: #703e2a;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 168%; /* 15.967px */
+  letter-spacing: 1.711px;
+  width: 10rem;
+  @include tabPot() {
+    width: 6rem;
+    font-size: 0.9504rem;
+    border-top: 2px solid #ab7965;
+    border-bottom: 2px solid #ab7965;
+  }
+}
+.dayofmonth {
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 5.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 168%;
+  letter-spacing: 6.5px;
+  margin-right: -0.8rem;
+  text-shadow: 2px 2px 4px rgba(112, 62, 42, 0.15);
+  @include tabPot() {
+    font-size: 2.8rem;
+  }
+}
+.year {
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.2rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 168%;
+  letter-spacing: 3px;
+  margin-top: -0.5rem;
+  text-shadow: 1px 1px 2px rgba(112, 62, 42, 0.1);
+  @include tabPot() {
+    font-size: 1.1rem;
+    margin-top: 0;
+  }
+}
+
+.fullDate {
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 168%;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(112, 62, 42, 0.1);
+  @include tabPot() {
+    font-size: 1.2rem;
+  }
+}
+
+.address {
+  margin-top: 3rem;
+  color: #703e2a;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 169.5%; /* 13.704px */
+  @include tabPot() {
+    margin-top: 1rem;
+    font-size: 0.8085rem;
+  }
+}
+.detailsBtn {
+  margin-top: 4rem;
+  border: 2px solid #703e2a;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-family: var(--font-quicksand);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  background-color: #703e2a;
+  color: white;
+  font-size: 2rem;
+  column-gap: 0.8rem;
+  cursor: pointer;
+  &:hover {
+    background-color: transparent;
+    color: #703e2a;
+  }
+  @include tabPot() {
+    margin-top: 2rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+    column-gap: 0.4rem;
+    font-size: 1rem;
+  }
+  & svg {
+    height: 3rem;
+    width: 3rem;
+    @include tabPot() {
+      height: 1rem;
+      width: 1rem;
+    }
+  }
+}
+.timer {
+  // transform: rotate(90deg);
+  position: absolute;
+  bottom: 1%;
+  right: 3%;
+  display: flex;
+  flex-direction: column;
+  background: #ffffffa1;
+  backdrop-filter: blur(2px);
+  border-radius: 0.5rem;
+  padding: 0 1rem;
+  @include tabPot() {
+    padding: 0 0.5rem;
+  }
+  &Label {
+    text-align: center;
+    color: #703e2a;
+    font-weight: 500;
+    font-size: 2rem;
+    @include tabPot() {
+      font-size: 1rem;
+    }
+    // font-family: var(--font-quicksand);
+    // font-weight: 400;
+  }
+}
+.modal {
+  &Header {
+    color: #120d26;
+    font-family: var(--font-quicksand);
+    font-size: 3rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    @include tabPot() {
+      font-size: 2.5rem;
+    }
+  }
+  &Body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+    @include tabPot() {
+      row-gap: 2.1rem;
+    }
+  }
+  &DateSection {
+    display: flex;
+    column-gap: 3rem;
+    align-items: center;
+    @include tabPot() {
+      column-gap: 1rem;
+    }
+  }
+  &LocationSection {
+    display: flex;
+    column-gap: 3rem;
+    align-items: center;
+    @include tabPot() {
+      column-gap: 1rem;
+    }
+  }
+  &Icon {
+    min-height: 5.5rem;
+    max-height: 5.5rem;
+    min-width: 5.5rem;
+    border-radius: 1.2rem;
+    background: rgba(33, 138, 102, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @include tabPot() {
+      min-height: 4.8rem;
+      max-height: 4.8rem;
+      min-width: 4.8rem;
+    }
+  }
+  &Details {
+    display: flex;
+    flex-direction: column;
+    &Header {
+      font-family: var(--font-quicksand);
+      font-size: 2.2rem;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 34px; /* 212.5% */
+      color: #120d26;
+      @include tabPot() {
+        font-size: 1.6rem;
+
+      }
+    }
+    &Text {
+      font-family: var(--font-quicksand);
+      font-size: 1.8rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      color: #444655;
+      @include tabPot() {
+        font-size: 1.2rem;
+      }
+    }
+  }
+  &Footer {
+    display: flex;
+    column-gap: 1rem;
+    margin-top: 2rem;
+    @include tabPot() {
+    margin-top: 0;
+    }
+    & div {
+      cursor: pointer;
+      border-radius: 1.5rem;
+      padding: 1rem 1.5rem;
+      font-family: var(--font-quicksand);
+      font-size: 2rem;
+      font-style: normal;
+      font-weight: 500;
+      @include tabPot() {
+        font-size: 1.6rem;
+        padding: 0.5rem 0.9rem;
+        border-radius: 1rem;
+      
+      }
+    }
+  }
+  &DirectionsBtn {
+    color: #218a66;
+    background: rgba(33, 138, 102, 0.12);
+  }
+  &CloseBtn {
+    color: #484646;
+    background: #eeeeef;
+  }
+}
+.animatedNameCon {
+  display: flex;
+  justify-content: center;
+  // transform: scale(0.8);
+  @include tabPot() {
+    transform: scale(0.8);
+  }
+  @include customBreakPoint(470px) {
+    transform: scale(0.7);
+  }
+  @include customBreakPoint(410px) {
+    transform: scale(0.6);
+  }
+  @include customBreakPoint(360px) {
+    transform: scale(0.5);
+  }
+  & path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: dash 10s ease-in-out forwards infinite;
+  }
+  @keyframes dash {
+    to {
+      stroke-dashoffset: 0;
+      fill: #703e2a;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+@import "./../../styles/abstracts/media_queries";
+
+.mainWrapper {
+  width: 70.5rem;
+  height: 99rem;
+  @include tabPot() {
+    width: 88vw;
+    height: 49rem;
+  }
+}

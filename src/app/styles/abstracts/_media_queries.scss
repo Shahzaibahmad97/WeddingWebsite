@@ -1,0 +1,46 @@
+
+/* Break Points
+mob=mobile phone
+tabp=tab-port
+tabl=tabland
+desk=desktop
+*/
+/*
+calculation
+1 em=16px;
+for mobile
+max-width =600px
+600/16 =37.5em
+for tablets in port mode
+max-width =900px
+900/16=56.25em
+for tablets in landescape mode or small desktop screen max-withd=1200px
+1200/16=75em
+for larger screen width more then 1800px
+1800/16=112.5em
+*/
+@mixin customBreakPoint($breakpoint) {
+  @media only screen and (max-width:$breakpoint) {
+    @content
+  }
+}
+@mixin mobile($breakpoint:37.5em) {
+  @media only screen and (max-width:$breakpoint) {
+    @content
+  }
+}
+@mixin tabPot($breakpoint:56.25em) {
+  @media only screen and (max-width:$breakpoint) {
+    @content
+  }
+}
+@mixin tabLand($breakpoint:75em) {
+  @media only screen and (max-width:$breakpoint) {
+    @content
+  }
+}
+@mixin desk($breakpoint:112.5em) {
+  @media only screen and (min-width:$breakpoint) {
+    @content
+  }
+}

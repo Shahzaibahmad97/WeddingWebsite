@@ -1,0 +1,31 @@
+@import "./../styles/abstracts/media_queries";
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+  max-width: 100vw;
+  @include tabPot() {
+    padding: 2rem;
+  }
+}
+.flowerRowImg {
+  position: relative;
+  height: 5rem;
+  width: 50rem;
+  max-width: 100vw;
+  margin-bottom: 5rem;
+}
+.footer {
+  width: 100vw;
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  padding: 0.5rem 0;
+  font-weight: 500;
+  font-size: 1.2rem;
+}

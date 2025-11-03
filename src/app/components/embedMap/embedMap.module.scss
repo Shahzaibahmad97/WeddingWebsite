@@ -1,0 +1,35 @@
+@import "./../../styles/abstracts/media_queries";
+
+.mapCon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+.mapsLocationHeader {
+  font-family: var(--font-cinzelDecorative);
+  color: #890620;
+  font-size: 5rem;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  // font-weight: 700;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  @include tabPot() {
+    font-size: 3rem;
+  }
+}
+.iframeCon {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  // border: 2px solid #890620;
+}
+.iframe {
+  width: 80vw;
+  height: 500px;
+  max-width: 70.5rem;
+}

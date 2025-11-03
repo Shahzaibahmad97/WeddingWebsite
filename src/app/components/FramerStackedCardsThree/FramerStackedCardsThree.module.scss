@@ -1,0 +1,16 @@
+@import "./../../styles/abstracts/media_queries";
+
+.defaultCardDimensions {
+  width: 70.5rem;
+  height: 99rem;
+  @include tabPot() {
+    width: 88vw;
+    height: 49rem;
+  }
+}
+.swipeSVG {
+  position: absolute;
+  bottom: 10%;
+  right: 10%;
+  z-index: 40;
+}

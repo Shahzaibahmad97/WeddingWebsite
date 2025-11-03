@@ -1,0 +1,14 @@
+@import "./../../styles/abstracts/_media_queries.scss";
+
+.footerCon {
+  font-family: var(--font-quicksand);
+}
+.logo {
+  position: relative;
+  height: 10rem;
+  width: 22rem;
+  @include tabPot() {
+    height: 5rem;
+    width: 17rem;
+  }
+}

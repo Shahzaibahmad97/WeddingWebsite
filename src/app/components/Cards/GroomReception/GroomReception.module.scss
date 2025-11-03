@@ -1,0 +1,400 @@
+@import "./../../../styles/abstracts/media_queries";
+
+.mainBody {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background-color: white;
+  &[data-size="predifined"] {
+    width: 70.5rem;
+    height: 99rem;
+    @include tabPot() {
+      width: 88vw;
+      height: 49rem;
+    }
+  }
+  & img {
+    object-fit: cover;
+  }
+  &Overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    padding: 5rem 9.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    @include tabPot() {
+      padding: 3rem 2.5rem;
+    }
+  }
+}
+.header {
+  margin-top: 1rem;
+  margin-bottom: 10rem;
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 115%;
+  letter-spacing: 1.294px;
+  border-top: 2px solid #0e5d30;
+  border-bottom: 2px solid #0e5d30;
+  @include tabPot() {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+  }
+}
+.declaration {
+  margin-top: 1rem;
+}
+.name {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-greatvibes);
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(14, 93, 48, 0.15);
+  margin: 1rem 0;
+  @include tabPot() {
+    font-size: 3.5rem;
+  }
+  @include customBreakPoint(425px) {
+    font-size: 2.8rem;
+  }
+}
+.relation {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 169.5%; /* 19.933px */
+  letter-spacing: 0.235px;
+  // white-space: nowrap;
+  margin-top: 2rem;
+  @include tabPot() {
+    font-size: 1.176rem;
+    margin-top: 0.5rem;
+  }
+  @include customBreakPoint(375px) {
+    font-size: 0.9rem;
+  }
+}
+.with {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 169.5%; /* 24.917px */
+  letter-spacing: 0.294px;
+  margin-top: 2rem;
+  // margin-bottom: -0.5rem;
+  // margin: 0.5rem 0;
+  @include tabPot() {
+    font-size: 1.47rem;
+    margin-bottom: -0.5rem;
+    margin-top: 0;
+  }
+}
+.dateTimeSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4rem;
+  @include tabPot() {
+    margin-top: 0;
+  }
+}
+.dateTimeRow {
+  display: flex;
+  align-items: center;
+}
+.dayOfWeek {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 169.5%;
+  letter-spacing: 3px;
+  padding: 0 0.7rem;
+  border-right: 2px solid #0e5d30;
+  text-shadow: 1px 1px 2px rgba(14, 93, 48, 0.1);
+  @include tabPot() {
+    font-size: 1.4rem;
+  }
+}
+.dayOfMonth {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 5.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 169.5%;
+  letter-spacing: 2px;
+  padding: 0 0.7rem;
+  text-shadow: 2px 2px 4px rgba(14, 93, 48, 0.15);
+  @include tabPot() {
+    font-size: 3.5rem;
+  }
+}
+.time {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 169.5%;
+  letter-spacing: 3px;
+  padding: 0 0.7rem;
+  border-left: 2px solid #0e5d30;
+  text-shadow: 1px 1px 2px rgba(14, 93, 48, 0.1);
+  @include tabPot() {
+    font-size: 1.4rem;
+  }
+}
+.monthYear {
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2.8rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 169.5%;
+  letter-spacing: 2.5px;
+  text-shadow: 1px 1px 2px rgba(14, 93, 48, 0.1);
+  margin-top: 0.5rem;
+  @include tabPot() {
+    font-size: 1.5rem;
+  }
+}
+.address {
+  padding: 0 1rem;
+  margin-top: 1rem;
+  color: #0e5d30;
+  text-align: center;
+  font-family: var(--font-quicksand);
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 169.5%; /* 13.704px */
+  margin-top: 2rem;
+  @include tabPot() {
+    font-size: 0.8085rem;
+    padding: 0 4rem;
+    margin-top: 0;
+  }
+  @include customBreakPoint(380px) {
+    padding: 0 2rem;
+  }
+}
+.detailsBtn {
+  margin-top: 4rem;
+  border: 2px solid #0e5d30;
+  padding: 0.7rem 1rem;
+  border-radius: 2rem;
+  font-family: var(--font-quicksand);
+  font-weight: 600;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  background-color: #0e5d30;
+  color: white;
+  column-gap: 0.8rem;
+  cursor: pointer;
+  &:hover {
+    background-color: transparent;
+    color: #0e5d30;
+  }
+  @include tabPot() {
+    margin-top: 2rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    column-gap: 0.4rem;
+  }
+  & svg {
+    height: 3rem;
+    width: 3rem;
+    @include tabPot() {
+      height: 1rem;
+      width: 1rem;
+    }
+  }
+}
+.timer {
+  // transform: rotate(90deg);
+  position: absolute;
+  bottom: 1%;
+  right: 3%;
+  display: flex;
+  flex-direction: column;
+  background: #ffffffa1;
+  backdrop-filter: blur(2px);
+  border-radius: 0.5rem;
+  padding: 0 0.5rem;
+  padding: 0 1rem;
+  @include tabPot() {
+    padding: 0 0.5rem;
+  }
+  &Label {
+    text-align: center;
+    color: #0e5d30;
+    font-weight: 500;
+    font-size: 2rem;
+    @include tabPot() {
+      font-size: 1rem;
+    }
+  }
+}
+.modal {
+  &Header {
+    color: #120d26;
+    font-family: var(--font-quicksand);
+    font-size: 3rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    @include tabPot() {
+      font-size: 2.5rem;
+    }
+  }
+  &Body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 3rem;
+    @include tabPot() {
+      row-gap: 2.1rem;
+    }
+  }
+  &DateSection {
+    display: flex;
+    column-gap: 3rem;
+    align-items: center;
+    @include tabPot() {
+      column-gap: 1rem;
+    }
+  }
+  &LocationSection {
+    display: flex;
+    column-gap: 3rem;
+    align-items: center;
+    @include tabPot() {
+      column-gap: 1rem;
+    }
+  }
+  &Icon {
+    min-height: 5.5rem;
+    max-height: 5.5rem;
+    min-width: 5.5rem;
+    border-radius: 1.2rem;
+    background: rgba(33, 138, 102, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @include tabPot() {
+      min-height: 4.8rem;
+      max-height: 4.8rem;
+      min-width: 4.8rem;
+    }
+  }
+  &Details {
+    display: flex;
+    flex-direction: column;
+    &Header {
+      font-family: var(--font-quicksand);
+      font-size: 2.2rem;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 34px; /* 212.5% */
+      color: #120d26;
+      @include tabPot() {
+        font-size: 1.6rem;
+      }
+    }
+    &Text {
+      font-family: var(--font-quicksand);
+      font-size: 1.8rem;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      color: #444655;
+      @include tabPot() {
+        font-size: 1.2rem;
+      }
+    }
+  }
+  &Footer {
+    display: flex;
+    column-gap: 1rem;
+    margin-top: 2rem;
+    @include tabPot() {
+      margin-top: 0;
+    }
+    & div {
+      cursor: pointer;
+      border-radius: 1.5rem;
+      padding: 1rem 1.5rem;
+      font-family: var(--font-quicksand);
+      font-size: 2rem;
+      font-style: normal;
+      font-weight: 500;
+      @include tabPot() {
+        font-size: 1.6rem;
+        padding: 0.5rem 0.9rem;
+        border-radius: 1rem;
+      }
+    }
+  }
+  &DirectionsBtn {
+    color: #218a66;
+    background: rgba(33, 138, 102, 0.12);
+  }
+  &CloseBtn {
+    color: #484646;
+    background: #eeeeef;
+  }
+}
+.animatedNameCon {
+  display: flex;
+  justify-content: center;
+  // transform: scale(0.7);
+  @include tabPot() {
+    transform: scale(0.7);
+  }
+  @include customBreakPoint(470px) {
+    transform: scale(0.6);
+    margin-bottom: -2rem;
+  }
+  @include customBreakPoint(410px) {
+    transform: scale(0.5);
+  }
+  @include customBreakPoint(360px) {
+    transform: scale(0.4);
+  }
+  & path {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: dash 10s ease-in-out forwards infinite;
+  }
+  @keyframes dash {
+    to {
+      stroke-dashoffset: 0;
+      fill: #0e5d30;
+    }
+  }
+}
