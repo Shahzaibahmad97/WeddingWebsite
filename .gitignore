@@ -28,6 +28,9 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# wedding configuration (keep your personal data private)
+wedding.config.js
+
 # vercel
 .vercel
 
