@@ -19,7 +19,7 @@ const FloatyPetals = ({}) => {
       for (var i = 0, len = petals.length; i < len; ++i) {
         var petal = petals[i];
         petal.innerHTML =
-          '<div class="rotate"><img src="https://qqz.works/wp-content/uploads/2021/08/petal.png" class="askew"></div>';
+          '<div class="rotate"><img src="/images/petal.png" alt="" class="askew"></div>';
         var scale = Math.random() * (0.8 - 0.4 + 0.4) + 0.2;
 
         var player = petal.animate(
